@@ -1,0 +1,10 @@
+artifacts/
+cache/
+out/
+build/
+node_modules/
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
